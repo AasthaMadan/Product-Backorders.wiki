@@ -31,6 +31,7 @@ _The data file contains the historical data for the 8 weeks prior to the week we
 * stop_auto_buy – Part risk flag
 * rev_stop – Part risk flag
 * went_on_backorder – Product actually went on backorder. This is the target value.
+
 **UNDERSTANDING**
 * Class imbalance (Only .67% volume of products went on back order)
 * lead_time has NA values 
